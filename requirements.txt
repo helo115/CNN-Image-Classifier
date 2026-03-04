@@ -1,0 +1,8 @@
+streamlit
+numpy
+pandas
+Pillow
+matplotlib
+scikit-learn
+tensorflow
+seaborn
